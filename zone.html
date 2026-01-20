@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>twilight zone</title>
+</head>
+<style> 
+    body {
+        background-image: url('over.jpeg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    h1 {
+        font-size: 3em;
+        text-transform: lowercase;
+        letter-spacing: 0.1em;
+    }
+
+    button {
+        background-color: rgb(50, 50, 50);
+        border: none;
+        padding: 15px 30px;
+        margin-top: 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+    }
+
+    .articles {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    article {
+        background-color: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 1.01em;
+        line-height: 1.6em;
+    }
+
+</style>
+<body onload="welcomeAlert()">
+
+    <h1>you have entered the twilight zone</h1>
+    <script>
+        function welcomeAlert() {
+            alert("welcome to the deepest part of me. the twilight zone");
+        }
+
+        function changeBg(element) {
+            element.style.backgroundColor = 'rgba(255, 255, 255, 0.2)';
+        }
+
+        function changeThirdParaBg() {
+            document.querySelectorAll('p')[2].style.backgroundColor = 'rgba(255, 255, 255, 0.2)';
+        }
+
+        function doubleClickAlert() {
+            alert("You double clicked the 2nd paragraph!");
+        }
+
+        function mouseOutFourth() {
+            alert("Mouse left the 4th paragraph!");
+        }
+    </script>
+
+    <div class="articles">
+    <article>
+        
+        <p onmouseover="changeThirdParaBg()">
+            the twilight zone is a place where reality bends and twists, where the familiar becomes strange and the ordinary turns extraordinary. it's a realm where time and space lose their meaning, and where the boundaries between dreams and reality blur. in this zone, one can encounter the surreal and the uncanny, experiencing moments that challenge perception and understanding. it's a journey into the unknown, a dive into the depths of imagination and subconscious, where anything is possible and nothing is as it seems.
+        </p>
+    </article>
+
+        <article>
+        
+        <p ondblclick="doubleClickAlert()">
+            as quiet as this world seems, the twilight zone is alive with whispers of forgotten dreams and echoes of lost memories. it's a sanctuary for the mind to wander freely, unbound by the constraints of reality. here, one can explore the depths of their own psyche, confronting fears and desires that lie hidden beneath the surface. the twilight zone invites introspection and self-discovery, offering a unique space to reflect on one's existence and purpose.
+        </p>
+    </article>
+
+        <article>
+        
+        <p>
+            despite the enigmatic nature of the twilight zone, it holds a certain allure and fascination. it's a place that beckons the curious and the adventurous, those willing to embrace the unknown and venture beyond the familiar. in this zone, one can find inspiration and creativity, drawing from the surreal landscapes and fantastical experiences that abound. it's a realm where imagination knows no bounds, and where the possibilities are limited only by one's own mind.
+        </p>
+    </article>
+
+        <article>
+        
+        <p onmouseout="mouseOutFourth()">
+            ultimately, the twilight zone serves as a reminder of the vastness and complexity of the human experience. it challenges us to question our perceptions and beliefs, encouraging us to explore the depths of our own consciousness. in this zone, we are reminded that reality is not always what it seems, and that there is always more to discover beyond the surface. it's a journey into the unknown, a dive into the depths of imagination and subconscious, where anything is possible and nothing is as it seems.
+        </p>
+    </article>
+    </div>
+</body>
+</html>
